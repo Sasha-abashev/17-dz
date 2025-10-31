@@ -1,0 +1,69 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background: #f7f8fa;
+  color: #333;
+}
+
+header {
+  background: #0066cc;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+#gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.image-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+  height: 230px; /* Єдина висота для всіх карток */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-card:hover {
+  transform: translateY(-4px);
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 🔥 робить всі зображення однаковими без спотворення */
+  display: block;
+}
+
+#loadMoreBtn {
+  display: block;
+  margin: 20px auto 40px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#loadMoreBtn:hover {
+  background: #004b99;
+}
+
+#loading {
+  text-align: center;
+  padding: 10px;
+  display: none;
+  color: #666;
+}
